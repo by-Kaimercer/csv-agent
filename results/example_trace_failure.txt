@@ -1,0 +1,5 @@
+Q: How many of the wines are sparkling wines?
+[router] -> simple
+N/A
+
+=> N/A   (2 LLM calls, 0 tool calls, 2.8s)

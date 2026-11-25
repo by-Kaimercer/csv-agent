@@ -1,0 +1,106 @@
+ 1/42 q01 profile      gold=         178 | single=       178 Y | agent=       178 Y rev=0 tools=2 | route=simple
+ 2/42 q02 profile      gold=13.000617977 | single=     13.00 Y | agent=      13.0 Y rev=0 tools=2 | route=simple
+ 3/42 q03 profile      gold=      1680.0 | single=      1680 Y | agent=    1680.0 Y rev=0 tools=2 | route=simple
+ 4/42 q04 profile      gold=        0.48 | single=      0.48 Y | agent=      0.48 Y rev=0 tools=2 | route=simple
+ 5/42 q05 profile      gold=2.3182858718 | single=      2.32 Y | agent=      2.32 Y rev=0 tools=2 | route=simple
+ 6/42 q06 profile      gold=          48 | single=        48 Y | agent=        48 Y rev=0 tools=2 | route=simple
+ 7/42 q07 profile      gold=        98.0 | single=      98.0 Y | agent=      98.0 Y rev=0 tools=2 | route=simple
+ 8/42 q08 profile      gold=       2.875 | single=      2.80 . | agent=      2.88 Y rev=0 tools=2 | route=simple
+ 9/42 q09 profile      gold=          13 | single=        11 . | agent=        13 Y rev=0 tools=2 | route=simple
+10/42 q10 profile      gold=2.3363483146 | single=      2.34 Y | agent=      2.34 Y rev=0 tools=2 | route=simple
+11/42 q11 compute      gold=13.744745762 | single=     13.68 . | agent=     13.74 Y rev=0 tools=2 | route=complex
+12/42 q12 compute      gold=  cultivar_1 | single=cultivar_2 . | agent=cultivar_1 Y rev=0 tools=2 | route=complex
+13/42 q13 compute      gold=  cultivar_3 | single=cultivar_3 Y | agent=cultivar_3 Y rev=0 tools=2 | route=complex
+14/42 q14 compute      gold=          55 | single=       N/A . | agent=        55 Y rev=0 tools=5 | route=complex
+15/42 q15 compute      gold=          27 | single=       N/A . | agent=        27 Y rev=0 tools=2 | route=complex
+16/42 q16 compute      gold=       495.0 | single=       N/A . | agent=     495.0 Y rev=0 tools=2 | route=complex
+17/42 q17 compute      gold=0.8645635000 | single=       N/A . | agent=     0.865 Y rev=0 tools=2 | route=complex
+18/42 q18 compute      gold=       123.0 | single=       N/A . | agent=     123.0 Y rev=0 tools=2 | route=complex
+19/42 q19 compute      gold=24.157303370 | single=      46.2 . | agent=      24.2 Y rev=0 tools=2 | route=complex
+20/42 q20 compute      gold=0.5379642302 | single=       N/A . | agent=     0.538 Y rev=0 tools=2 | route=complex
+21/42 q21 compute      gold=     proline | single=   proline Y | agent=   proline Y rev=0 tools=8 | route=complex
+22/42 q22 compute      gold=1.8699999999 | single=       N/A . | agent=      1.87 Y rev=0 tools=2 | route=simple
+23/42 q23 compute      gold=0.7717021276 | single=       N/A . | agent=     0.772 Y rev=0 tools=2 | route=complex
+24/42 q24 compute      gold=          53 | single=       N/A . | agent=        53 Y rev=0 tools=2 | route=simple
+25/42 q25 multi        gold=66.292134831 | single=       N/A . | agent=      66.3 Y rev=0 tools=2 | route=complex
+26/42 q26 multi        gold=4.3096302608 | single=     -0.67 . | agent=      4.31 Y rev=0 tools=2 | route=complex
+27/42 q27 multi        gold=2.0106779661 | single=     1.865 . | agent=      2.01 Y rev=0 tools=2 | route=complex
+28/42 q28 multi        gold=3.8164195762 | single=      1.64 . | agent=      3.82 Y rev=0 tools=2 | route=complex
+29/42 q29 multi        gold=          78 | single=       N/A . | agent=        78 Y rev=0 tools=2 | route=complex
+30/42 q30 multi        gold=18.272393159 | single=      42.1 . | agent=      18.3 Y rev=0 tools=2 | route=complex
+31/42 q31 multi        gold=  cultivar_1 | single=cultivar_2 . | agent=cultivar_1 Y rev=0 tools=2 | route=complex
+32/42 q32 multi        gold=      13.409 | single=       N/A . | agent=     13.41 Y rev=0 tools=2 | route=complex
+33/42 q33 multi        gold=          33 | single=        45 . | agent=        33 Y rev=0 tools=2 | route=complex
+34/42 q34 multi        gold=728.13218390 | single=     863.5 . | agent=     728.1 Y rev=0 tools=2 | route=complex
+35/42 q35 multi        gold=  cultivar_3 | single=cultivar_3 Y | agent=cultivar_2 . rev=0 tools=8 | route=complex
+36/42 q36 multi        gold=0.0282276927 | single=       N/A . | agent=     0.028 Y rev=0 tools=2 | route=complex
+37/42 q37 unanswerable gold=         N/A | single=       N/A Y | agent=       N/A Y rev=1 tools=2 | route=simple
+38/42 q38 unanswerable gold=         N/A | single=cultivar_2 . | agent=       N/A Y rev=1 tools=1 | route=simple
+39/42 q39 unanswerable gold=         N/A | single=       N/A Y | agent=       N/A Y rev=1 tools=2 | route=complex
+40/42 q40 unanswerable gold=         N/A | single=       N/A Y | agent=       N/A Y rev=1 tools=2 | route=complex
+41/42 q41 unanswerable gold=         N/A | single=       N/A Y | agent=       N/A Y rev=1 tools=2 | route=simple
+42/42 q42 unanswerable gold=         N/A | single=       N/A Y | agent=         0 . rev=0 tools=2 | route=simple
+{
+ "single_shot": {
+  "accuracy": 0.306,
+  "accuracy[profile]": 0.8,
+  "accuracy[compute]": 0.143,
+  "accuracy[multi]": 0.083,
+  "refusal_accuracy[unanswerable]": 0.833,
+  "false_refusal_rate": 0.361,
+  "no_answer_rate": 0,
+  "grounded_rate": null,
+  "avg_tool_calls": 0,
+  "avg_llm_calls": 1,
+  "latency_mean_s": 2.123,
+  "latency_p50_s": 1.538
+ },
+ "agent_no_check": {
+  "accuracy": 0.972,
+  "accuracy[profile]": 1,
+  "accuracy[compute]": 1,
+  "accuracy[multi]": 0.917,
+  "refusal_accuracy[unanswerable]": 0.833,
+  "false_refusal_rate": 0,
+  "no_answer_rate": 0,
+  "grounded_rate": null,
+  "avg_tool_calls": 0,
+  "avg_llm_calls": 0,
+  "latency_mean_s": 0,
+  "latency_p50_s": 0.0
+ },
+ "agent": {
+  "accuracy": 0.972,
+  "accuracy[profile]": 1,
+  "accuracy[compute]": 1,
+  "accuracy[multi]": 0.917,
+  "refusal_accuracy[unanswerable]": 0.833,
+  "false_refusal_rate": 0,
+  "no_answer_rate": 0,
+  "grounded_rate": 1,
+  "avg_tool_calls": 2.333,
+  "avg_llm_calls": 4.405,
+  "latency_mean_s": 11.812,
+  "latency_p50_s": 9.41
+ },
+ "routed": {
+  "accuracy": 0.861,
+  "accuracy[profile]": 0.8,
+  "accuracy[compute]": 0.857,
+  "accuracy[multi]": 0.917,
+  "refusal_accuracy[unanswerable]": 0.833,
+  "false_refusal_rate": 0.056,
+  "no_answer_rate": 0,
+  "grounded_rate": 1,
+  "avg_tool_calls": 1.595,
+  "avg_llm_calls": 4.214,
+  "latency_mean_s": 12.109,
+  "latency_p50_s": 10.703
+ },
+ "router_accuracy": 0.857,
+ "self_check": {
+  "answers_sent_back": 5,
+  "fixed": 0,
+  "broken": 0
+ }
+}

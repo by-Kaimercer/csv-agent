@@ -1,0 +1,4 @@
+pandas>=2.2
+numpy
+requests
+scikit-learn  # only to rebuild data/wine.csv with data/build_dataset.py
